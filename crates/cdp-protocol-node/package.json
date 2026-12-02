@@ -48,10 +48,10 @@
     "index.d.ts"
   ],
   "optionalDependencies": {
-    "cdp-driver-darwin-x64": "0.5.0",
-    "cdp-driver-win32-x64-msvc": "0.5.0",
-    "cdp-driver-linux-x64-gnu": "0.5.0",
-    "cdp-driver-darwin-arm64": "0.5.0",
-    "cdp-driver-linux-arm64-gnu": "0.5.0"
+    "cdp-driver-darwin-x64": "0.5.1",
+    "cdp-driver-win32-x64-msvc": "0.5.1",
+    "cdp-driver-linux-x64-gnu": "0.5.1",
+    "cdp-driver-darwin-arm64": "0.5.1",
+    "cdp-driver-linux-arm64-gnu": "0.5.1"
   }
 }
