@@ -13,7 +13,7 @@ defaults:
 
 jobs:
   # Disabled: smoke/load testing is run locally against a real Chrome.
-  # Re-enable and add `test` back to the publish `needs:` list to gate on CI.
+  # Re-enable and add `test` to the build `needs:` list to gate on it.
   # test:
   #   name: test (linux + headless chrome)
   #   runs-on: ubuntu-latest

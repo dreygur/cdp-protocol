@@ -188,6 +188,16 @@ Confirms the pending-request map is race-free, workers don't cross-talk, and
 
 ## Publishing
 
-CI (`.github/workflows/node-bindings.yml`) builds one `.node` per platform, then
-on a `node-v*` tag runs `napi prepublish` + `npm publish`. Per-platform binaries
-ship as `@scope`-style optional dependencies of the meta package.
+Releases go out from a local machine. CI never publishes to npm or crates.io;
+`.github/workflows/node-bindings.yml` only builds one `.node` per platform and
+uploads each as a `bindings-<target>` artifact.
+
+```sh
+gh run download <run-id> -D artifacts   # the five CI builds
+npx napi create-npm-dirs                # npm/ is gitignored
+npx napi artifacts                      # move them into npm/<platform>
+npm publish                             # prepublishOnly checks versions and publishes each platform package
+cargo publish -p cdp-driver             # from the repo root
+```
+
+Per-platform binaries ship as optional dependencies of the meta package.
