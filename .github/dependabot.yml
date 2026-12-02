@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      # napi-derive emits calls into napi, so a split bump fails to build.
+      napi:
+        patterns: ["napi*"]
 
   - package-ecosystem: npm
     directory: "/crates/cdp-protocol-node"
