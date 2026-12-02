@@ -193,6 +193,7 @@ Releases go out from a local machine. CI never publishes to npm or crates.io;
 uploads each as a `bindings-<target>` artifact.
 
 ```sh
+npm ci                                  # installs the napi CLI that npx runs
 gh run download <run-id> -D artifacts   # the five CI builds
 npx napi create-npm-dirs                # npm/ is gitignored
 npx napi artifacts                      # move them into npm/<platform>
