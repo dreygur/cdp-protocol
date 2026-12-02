@@ -41,7 +41,7 @@
     "example:industrial": "node examples/industrial.mjs"
   },
   "devDependencies": {
-    "@napi-rs/cli": "^3.10.12"
+    "@napi-rs/cli": "^3.10"
   },
   "files": [
     "index.js",

@@ -11,8 +11,13 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    # Bump the lockfile, not the range, while the new version fits it.
+    versioning-strategy: increase-if-necessary
 
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: weekly
+    ignore:
+      # @1.88 is the MSRV, not a stale version; the rest use @stable.
+      - dependency-name: dtolnay/rust-toolchain
